@@ -66,6 +66,7 @@ body {
 
 .logo span {
   background: var(--degradado-principal);
+  background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -158,6 +159,7 @@ body {
 
 .texto-azul {
   background: var(--degradado-principal);
+  background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -219,6 +221,7 @@ body {
   font-size: 1.55rem;
   background: var(--degradado-principal);
   -webkit-background-clip: text;
+  background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
