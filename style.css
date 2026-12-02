@@ -1,0 +1,96 @@
+body {
+  font-family: system-ui, sans-serif;
+  background-color: #0f172a;
+  color: #f8fafc;
+  margin: 0;
+  line-height: 1.6;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 6%;
+  background: #1e293b;
+}
+
+.logo {
+  font-weight: 800;
+  font-size: 1.2rem;
+}
+
+.logo span {
+  color: #38bdf8;
+}
+
+.btn-cta {
+  background: #38bdf8;
+  color: #0f172a;
+  text-decoration: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  font-weight: 700;
+}
+
+.hero {
+  text-align: center;
+  padding: 4.5rem 10%;
+  max-width: 800px;
+  margin: auto;
+}
+
+.servicios {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem 6%;
+}
+
+.servicio-card {
+  background: #1e293b;
+  padding: 1.8rem;
+  border-radius: 10px;
+  border-top: 3px solid #38bdf8;
+}
+
+.calculadora, footer {
+  background: #1e293b;
+  margin: 3rem 6%;
+  padding: 2.5rem;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.inputs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+input {
+  padding: 0.6rem;
+  border-radius: 6px;
+  border: 1px solid #475569;
+  background: #0f172a;
+  color: white;
+  margin-left: 0.5rem;
+}
+
+button {
+  background: #38bdf8;
+  color: #0f172a;
+  border: none;
+  padding: 0.7rem 1.4rem;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.resultado {
+  font-size: 1.2rem;
+  color: #38bdf8;
+  font-weight: bold;
+  margin-top: 1.5rem;
+}

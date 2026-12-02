@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DataPulse | Consultoría en Datos y Business Intelligence</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">DATA10<span>.BI</span></div>
+    <a href="#contacto" class="btn-cta">Agendar Diagnóstico</a>
+  </header>
+
+  <section class="hero">
+    <h1>Transforma datos dispersos en decisiones rentables</h1>
+    <p>Diseñamos pipelines de datos, tableros ejecutivos en Power BI y modelos predictivos a la medida.</p>
+  </section>
+
+  <section class="servicios">
+    <div class="servicio-card">
+      <h3>Dashboards Ejecutivos</h3>
+      <p>Visualización en tiempo real de KPIs financieros, comerciales y operativos.</p>
+    </div>
+    <div class="servicio-card">
+      <h3>Ingeniería de Datos (ETL)</h3>
+      <p>Automatización e integración limpia desde tus ERPs, CRMs y bases SQL.</p>
+    </div>
+    <div class="servicio-card">
+      <h3>Analítica Predictiva</h3>
+      <p>Proyección de demanda y prevención de fuga de clientes con Machine Learning.</p>
+    </div>
+  </section>
+
+  <section class="calculadora">
+    <h2>Simulador de Ahorro con Automatización BI</h2>
+    <p>Calcula cuánto dinero pierde tu equipo preparando reportes manuales cada mes:</p>
+    <div class="inputs">
+      <label>Horas semanales en reportes manuales:
+        <input type="number" id="horas" value="15" min="1">
+      </label>
+      <label>Costo promedio por hora del analista ($ USD):
+        <input type="number" id="tarifa" value="30" min="5">
+      </label>
+      <button id="calcular">Calcular Impacto Anual</button>
+    </div>
+    <p id="resultado-roi" class="resultado"></p>
+  </section>
+
+  <footer id="contacto">
+    <h2>¿Listo para escalar tu estrategia de datos?</h2>
+    <form id="form-contacto">
+      <input type="email" id="correo" placeholder="Tu correo corporativo" required>
+      <button type="submit">Solicitar Consultoría</button>
+    </form>
+    <p id="confirmacion"></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
