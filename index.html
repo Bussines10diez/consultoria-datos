@@ -47,14 +47,29 @@
     <p id="resultado-roi" class="resultado"></p>
   </section>
 
-  <footer id="contacto">
-    <h2>¿Listo para escalar tu estrategia de datos?</h2>
-    <form id="form-contacto">
-      <input type="email" id="correo" placeholder="Tu correo corporativo" required>
-      <button type="submit">Solicitar Consultoría</button>
-    </form>
-    <p id="confirmacion"></p>
+    <footer id="contacto" class="seccion">
+    <div class="caja-destacada contacto-box">
+      <h2>Hablemos de tu estrategia de datos</h2>
+      <p>Déjanos tus datos y te enviaremos un diagnóstico inicial sin compromiso.</p>
+      
+      <form id="form-contacto" action="https://web3forms.com" method="POST" class="form-grid">
+        <input type="hidden" name="access_key" value="8d065d13-26d8-46f2-87c6-4f77a52398f5">
+        <input type="hidden" name="subject" value="Nuevo cliente desde DataPulse BI">
+        <input type="checkbox" name="botcheck" style="display: none;">
+
+        <input type="text" name="name" id="nombre" placeholder="Tu nombre o empresa" required>
+        <input type="email" name="email" id="correo" placeholder="Correo corporativo" required>
+        <select name="servicio" id="servicio-interes">
+          <option value="Dashboards BI">Dashboards en Power BI / Tableau</option>
+          <option value="Automatizacion ETL">Automatización de Datos (SQL / Python)</option>
+          <option value="Consultoria Integral">Consultoría Integral de Datos</option>
+        </select>
+        <button type="submit" class="btn-cta">Enviar Solicitud</button>
+      </form>
+      <p id="confirmacion" class="mensaje-exito"></p>
+    </div>
   </footer>
+
 
   <script src="script.js"></script>
 </body>
