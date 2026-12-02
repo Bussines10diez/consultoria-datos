@@ -1,57 +1,104 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" data-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>DataPulse | Consultoría en Datos y Business Intelligence</title>
+  <title>DataPulse BI | Consultoría en Análisis de Datos</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link href="https://googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="navbar">
-    <div class="logo">DATA10<span>.BI</span></div>
-    <a href="#contacto" class="btn-cta">Agendar Diagnóstico</a>
+    <div class="logo">DATAPULSE<span>.BI</span></div>
+    <nav class="nav-acciones">
+      <a href="#servicios" class="nav-link">Servicios</a>
+      <a href="#simulador" class="nav-link">Calculadora ROI</a>
+      <button id="toggle-tema" class="btn-tema" aria-label="Cambiar tema">☀️ Modo Claro</button>
+      <a href="#contacto" class="btn-cta">Agendar Diagnóstico</a>
+    </nav>
   </header>
 
   <section class="hero">
-    <h1>Transforma datos dispersos en decisiones rentables</h1>
-    <p>Diseñamos pipelines de datos, tableros ejecutivos en Power BI y modelos predictivos a la medida.</p>
+    <div class="hero-texto">
+      <span class="badge">Consultoría & Inteligencia de Negocios</span>
+      <h1>Convierte tus datos en <span class="texto-azul">decisiones rentables</span></h1>
+      <p>Diseñamos arquitecturas de datos, tableros ejecutivos en Power BI y modelos predictivos para escalar la rentabilidad de tu empresa.</p>
+      <div class="hero-botones">
+        <a href="#contacto" class="btn-cta">Solicitar Auditoría Gratuita</a>
+        <a href="#simulador" class="btn-secundario">Calcular Ahorro</a>
+      </div>
+    </div>
+
+    <div class="dashboard-preview">
+      <div class="dash-header">
+        <span>Resumen Ejecutivo Q4</span>
+        <span class="estado-vivo">● En tiempo real</span>
+      </div>
+      <div class="kpis">
+        <div class="kpi-box">
+          <small>Crecimiento Ingresos</small>
+          <strong>+34.8%</strong>
+        </div>
+        <div class="kpi-box">
+          <small>Tiempo en Reportes</small>
+          <strong>-82%</strong>
+        </div>
+      </div>
+      <div class="barras">
+        <div class="barra" style="height: 45%"><span>Ene</span></div>
+        <div class="barra" style="height: 62%"><span>Feb</span></div>
+        <div class="barra" style="height: 58%"><span>Mar</span></div>
+        <div class="barra" style="height: 80%"><span>Abr</span></div>
+        <div class="barra activa" style="height: 95%"><span>May</span></div>
+      </div>
+    </div>
   </section>
 
-  <section class="servicios">
-    <div class="servicio-card">
-      <h3>Dashboards Ejecutivos</h3>
-      <p>Visualización en tiempo real de KPIs financieros, comerciales y operativos.</p>
-    </div>
-    <div class="servicio-card">
-      <h3>Ingeniería de Datos (ETL)</h3>
-      <p>Automatización e integración limpia desde tus ERPs, CRMs y bases SQL.</p>
-    </div>
-    <div class="servicio-card">
-      <h3>Analítica Predictiva</h3>
-      <p>Proyección de demanda y prevención de fuga de clientes con Machine Learning.</p>
+  <section id="servicios" class="seccion">
+    <h2 class="titulo-seccion">Soluciones de Datos a la Medida</h2>
+    <div class="grid-servicios">
+      <article class="card">
+        <div class="icono">📊</div>
+        <h3>Dashboards Ejecutivos</h3>
+        <p>Visualización interactiva en Power BI y Tableau conectada directamente a tus ventas, finanzas y operaciones.</p>
+      </article>
+      <article class="card">
+        <div class="icono">⚙️</div>
+        <h3>Ingeniería y Pipelines ETL</h3>
+        <p>Extracción, limpieza y automatización desde tus bases SQL, Excel, ERP o CRM sin intervención manual.</p>
+      </article>
+      <article class="card">
+        <div class="icono">🧠</div>
+        <h3>Analítica Predictiva</h3>
+        <p>Modelos en Python para proyectar demanda, optimizar inventarios y detectar fuga de clientes a tiempo.</p>
+      </article>
     </div>
   </section>
 
-  <section class="calculadora">
-    <h2>Simulador de Ahorro con Automatización BI</h2>
-    <p>Calcula cuánto dinero pierde tu equipo preparando reportes manuales cada mes:</p>
-    <div class="inputs">
-      <label>Horas semanales en reportes manuales:
-        <input type="number" id="horas" value="15" min="1">
-      </label>
-      <label>Costo promedio por hora del analista ($ USD):
-        <input type="number" id="tarifa" value="30" min="5">
-      </label>
-      <button id="calcular">Calcular Impacto Anual</button>
+  <section id="simulador" class="seccion">
+    <div class="caja-destacada">
+      <h2>Simulador de Ahorro con Automatización BI</h2>
+      <p>Descubre cuánto dinero recupera tu empresa al eliminar reportes manuales en hojas de cálculo:</p>
+      <div class="inputs-grid">
+        <label>Horas semanales en reportes manuales
+          <input type="number" id="horas" value="15" min="1">
+        </label>
+        <label>Costo por hora del equipo ($ USD)
+          <input type="number" id="tarifa" value="30" min="5">
+        </label>
+        <button id="calcular" class="btn-cta">Calcular Impacto Anual</button>
+      </div>
+      <div id="resultado-roi" class="resultado-box">
+        Automatizar estos reportes ahorraría aproximadamente <strong>$23,400 USD</strong> al año.
+      </div>
     </div>
-    <p id="resultado-roi" class="resultado"></p>
   </section>
 
-    <footer id="contacto" class="seccion">
+  <footer id="contacto" class="seccion">
     <div class="caja-destacada contacto-box">
       <h2>Hablemos de tu estrategia de datos</h2>
       <p>Déjanos tus datos y te enviaremos un diagnóstico inicial sin compromiso.</p>
-      
       <form id="form-contacto" action="https://web3forms.com" method="POST" class="form-grid">
         <input type="hidden" name="access_key" value="8d065d13-26d8-46f2-87c6-4f77a52398f5">
         <input type="hidden" name="subject" value="Nuevo cliente desde DataPulse BI">
@@ -69,7 +116,6 @@
       <p id="confirmacion" class="mensaje-exito"></p>
     </div>
   </footer>
-
 
   <script src="script.js"></script>
 </body>
